@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f6f5eb">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="description" content="Get help with Frigate sign-in, live sound, recordings and snapshots in Hushsignal.">
+  <title>Support · Hushsignal</title>
+  <link rel="icon" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap">
+  <a class="brand" href="../" aria-label="Hushsignal home"><img src="../icon.png" width="40" height="40" alt="">Hushsignal</a>
+  <nav aria-label="Site"><a href="../privacy/">Privacy</a><a href="../support/">Support</a></nav>
+</header>
+<main id="main" class="article">
+<h1>Using Hushsignal</h1>
+<p>Hushsignal is an independent Frigate viewer for iPhone and iPad. It requires iOS or iPadOS 17.4 or later. Choose <strong>Try offline demo</strong> to explore without an account.</p>
+<h2>Connect your server</h2>
+<p>Enter the final HTTPS address of your Frigate server, including any port and proxy path. Use a Frigate viewer account and its built-in password login. External single sign-on and direct RTSP URLs are unsupported. If you use a reverse proxy, check that it preserves the path, cookies and WebSocket upgrades. For recordings, use an HTTPS certificate trusted by the device.</p>
+<h2>Listen to several cameras</h2>
+<p>Use the speaker for sound while viewing. Tap headphones on each camera you want to hear outside the app. Turning headphones off keeps sound in the foreground. Muting the speaker stops both modes. Tap the Picture in Picture button separately to float the video on supported devices.</p>
+<p>If you see <strong>No audio</strong>, the video can still play. Check for an audio track in the Frigate live stream. H.264 video with AAC audio is a good starting point. For <strong>Not listening</strong>, check the network, session and output device. Resume after disconnecting headphones.</p>
+<aside>Playback and loss cues can stop during interruptions, connection failures or device suspension. Do not rely on Hushsignal for supervision, alarms or emergency response.</aside>
+<h2>Replay and snapshots</h2>
+<p>Open a camera, then choose Recordings to scrub, zoom or jump to an event. Your Frigate retention settings determine what is available. For recorded sound, stop the same camera’s live audio. Use the shutter on live video to save a frame. Allow add-only access to Photos. The app shows the source and saved dimensions.</p>
+<h2 id="contact">Contact during testing</h2>
+<p>If you’re a beta tester, open TestFlight, select Hushsignal and choose <strong>Send Beta Feedback</strong>. Include the app build, OS version, Frigate version and steps to reproduce. If possible, reproduce the issue in the offline demo. Omit credentials, server addresses, camera names, private images, recordings and unredacted logs.</p>
+<p><a href="../privacy/">Read the privacy policy</a></p>
+</main>
+<footer class="wrap">
+  <small>Independent Frigate companion · Preview</small>
+  <nav aria-label="More information"><a href="../privacy/">Privacy</a><a href="../support/">Support</a></nav>
+</footer>
+</body>
+</html>

@@ -1,0 +1,36 @@
+name: Bug report
+description: Report unexpected behavior using a safe reproduction.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report is public. Describe behavior in words using fictional examples only.
+        For security concerns, follow SECURITY.md instead.
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to reproduce"
+      description: "Use the demo or synthetic fixture. Name the controls you tapped and how often the issue occurs."
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: "Expected and observed behavior"
+      description: "Mention interruptions, elapsed loss and recovery where applicable."
+    validations:
+      required: true
+  - type: textarea
+    id: versions
+    attributes:
+      label: "App and environment"
+      description: "App build, iOS version, device model or simulator, Frigate and go2rtc versions. Include audio and video codecs if relevant. Use unknown where needed."
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: I have omitted credentials, URLs, hosts, IPs, tokens, camera names, personal details, footage, audio, screenshots, logs, configs and attachments.
+          required: true

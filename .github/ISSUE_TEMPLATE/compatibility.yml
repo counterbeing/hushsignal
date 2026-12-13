@@ -1,0 +1,36 @@
+name: Compatibility report
+description: Describe a Frigate installation that behaves differently.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report is public. Describe behavior in words using fictional examples only.
+        For security concerns, follow SECURITY.md instead.
+  - type: textarea
+    id: setup
+    attributes:
+      label: "Connection and media"
+      description: "State built-in auth or SSO, direct or proxy, base path yes or no, certificate trust type, and go2rtc mapping style. Omit actual addresses, names and configuration."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Reproduction and result"
+      description: "Describe expected and actual behavior, whether the demo works and any difference between audio, video, PiP and recording playback."
+    validations:
+      required: true
+  - type: textarea
+    id: versions
+    attributes:
+      label: "App and environment"
+      description: "App build, iOS version, device model or simulator, Frigate and go2rtc versions. Include audio and video codecs if relevant. Use unknown where needed."
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: I have omitted credentials, URLs, hosts, IPs, tokens, camera names, personal details, footage, audio, screenshots, logs, configs and attachments.
+          required: true

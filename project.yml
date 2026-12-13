@@ -1,0 +1,99 @@
+name: Hushsignal
+options:
+  deploymentTarget:
+    iOS: "17.4"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    CODE_SIGN_STYLE: Automatic
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: 19
+targets:
+  Hushsignal:
+    type: application
+    platform: iOS
+    sources: [Hushsignal, Shared]
+    dependencies:
+      - target: HushsignalActivity
+        embed: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.corylogan.hushsignal
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SWIFT_OBJC_BRIDGING_HEADER: Hushsignal/Playout.h
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        SUPPORTS_MACCATALYST: NO
+    info:
+      path: Hushsignal/Info.plist
+      properties:
+        CFBundleDisplayName: Hushsignal
+        CFBundleName: Hushsignal
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSApplicationCategoryType: public.app-category.utilities
+        UIBackgroundModes: [audio]
+        NSSupportsLiveActivities: true
+        NSLocalNetworkUsageDescription: Hushsignal connects directly to your Frigate server for live video, sound and recordings.
+        NSPhotoLibraryAddUsageDescription: Hushsignal adds snapshots to Photos only when you tap the shutter. It cannot read your photo library.
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+  HushsignalActivity:
+    type: app-extension
+    platform: iOS
+    sources: [ListeningWidget, Shared]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.corylogan.hushsignal.activity
+        APPLICATION_EXTENSION_API_ONLY: YES
+        SKIP_INSTALL: YES
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS: "$(inherited) LISTENING_WIDGET"
+    info:
+      path: ListeningWidget/Info.plist
+      properties:
+        CFBundleDisplayName: Hushsignal
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+  HushsignalTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [Tests]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.corylogan.hushsignal.tests
+        GENERATE_INFOPLIST_FILE: YES
+    dependencies:
+      - target: Hushsignal
+  HushsignalUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [UITests]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.corylogan.hushsignal.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: Hushsignal
+    dependencies:
+      - target: Hushsignal
+schemes:
+  Hushsignal:
+    build:
+      targets:
+        Hushsignal: all
+    test:
+      targets:
+        - HushsignalTests
+        - HushsignalUITests

@@ -1,0 +1,757 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0617E2C80CEF3B4D8D4C9D2B /* harbor-sound.m4a in Resources */ = {isa = PBXBuildFile; fileRef = C5EDF1A06DFB64E4393805BF /* harbor-sound.m4a */; };
+		0A756C1D336EACA26AF650E3 /* Fragment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C1BC584D8E05125E5E49459 /* Fragment.swift */; };
+		0C28920D237039EBBA85284A /* Monitoring.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D888F12905F3A8245C319F6 /* Monitoring.swift */; };
+		1A4EDD8131EDF8CC68598E3E /* LiveZoom.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CB712755BC40F3F91A5851B /* LiveZoom.swift */; };
+		1C430C477912ECA75E52E898 /* HushsignalActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23D9AEFC06B11C0C519232CC /* HushsignalActivity.swift */; };
+		1CBDD00C24705A24739961A8 /* cove-sound.m4a in Resources */ = {isa = PBXBuildFile; fileRef = F6CF998E34CB1F4FB68CC828 /* cove-sound.m4a */; };
+		38C1F8CC348D64426DEA44CB /* harbor-picture.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 828008A3A404E6C4AE8196DB /* harbor-picture.mp4 */; };
+		3C0D005984B90549C7D4B43E /* Frigate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D18B0616BB8039660DBA821 /* Frigate.swift */; };
+		459DA7F61AE28FD65D5F2343 /* ListeningCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD60484C4E2BB53E8E50029D /* ListeningCard.swift */; };
+		4741AADBE4A5E716B331B08C /* HushsignalApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 983164F0FFED02708640CC1E /* HushsignalApp.swift */; };
+		47D171920A919A52F03542D6 /* ListeningTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36139B809DA1395192FEE28B /* ListeningTests.swift */; };
+		6B45F30F7F7464F1EF416834 /* ListeningFlow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10DDB4DB0BD08CCE3D74D9DF /* ListeningFlow.swift */; };
+		714B99A6BDF2725FCE3764E1 /* MonitoringTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1FBB178D5E03CF1C1E5F4C /* MonitoringTests.swift */; };
+		75D2578D68F65969B2B2E52E /* SnapshotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B91AB002AE098952B5190E28 /* SnapshotTests.swift */; };
+		77C11F393D5D3EBB2370F359 /* Picture.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E200B96A48275FA6BA7B5F8 /* Picture.swift */; };
+		7AC9B6F6D1E165B7067ADC5A /* ListeningCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD60484C4E2BB53E8E50029D /* ListeningCard.swift */; };
+		8274731D0E61483C1C97FD15 /* Views.swift in Sources */ = {isa = PBXBuildFile; fileRef = 171DE48C8369834989987D57 /* Views.swift */; };
+		98FB834160CAB75E3C6EE609 /* Feed.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2026D44B4A4527E9852E501A /* Feed.swift */; };
+		99CBE73E15DD294A9AF16AC9 /* ListeningSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = C75C4A26CBE7CC60F2A52A93 /* ListeningSession.swift */; };
+		9F8926834FEB64C79A801172 /* Sound.swift in Sources */ = {isa = PBXBuildFile; fileRef = 026326D44A702C0492C5F88F /* Sound.swift */; };
+		AF92FA5A09F1C2B4C6C25D9F /* harbor.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 83841463600BE38E0CD4EE4E /* harbor.mp4 */; };
+		C4DAEEDF0BBD1C28F79B46C0 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = B887473EF570D93DCAE1E944 /* PrivacyInfo.xcprivacy */; };
+		C8178D74DEFA5BBA44A3C343 /* Snapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = E71979BCE497976A7C3A7A4E /* Snapshot.swift */; };
+		CAC7E2E506A91FDB8C1CFBD4 /* cove.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = DBB240EA72F7B7CD2FD01359 /* cove.mp4 */; };
+		CC4A8E04F94754EEB8066213 /* OfflineDemo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76F09A30E2298371774EEF86 /* OfflineDemo.swift */; };
+		D124A7756E06FA2A84EA19C8 /* HushsignalActivity.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 45AD1E15D484F3C3ECFD8AB5 /* HushsignalActivity.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		D9E29EA7949AEA89D8582201 /* HushsignalTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CFC8F4316A4870F2443F9B8 /* HushsignalTests.swift */; };
+		DA2BF59D592883DE951C1141 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EF956860DD175B7735BFEA81 /* Assets.xcassets */; };
+		DB8E9D11936FD64E6A6938D9 /* cove-picture.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 89E317F0638174FA9C623842 /* cove-picture.mp4 */; };
+		E2DC01EDF3C554273AF2D0CD /* Shutter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5362E6B9E044B508C0E69DEE /* Shutter.swift */; };
+		E9643748943840CACABEF31D /* Flow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9613E2688D0F5340A25DC0B1 /* Flow.swift */; };
+		EF1C1D8DE5B012C8478FF35F /* Replay.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB1A02E6EF7559C0C5638B57 /* Replay.swift */; };
+		F031358BD70DE292EC02B769 /* Playout.c in Sources */ = {isa = PBXBuildFile; fileRef = 0C22D0541E24B2BB8515662F /* Playout.c */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		4DDEF3008839A4E281B90969 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0CE3A2F4B1F59C806B6F4147 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 34D60D6E992139798B0E8079;
+			remoteInfo = Hushsignal;
+		};
+		E853925F4DC16D9D8419FB41 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0CE3A2F4B1F59C806B6F4147 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 34D60D6E992139798B0E8079;
+			remoteInfo = Hushsignal;
+		};
+		F2A9030B4150A54CB8E1C166 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0CE3A2F4B1F59C806B6F4147 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 606F720500143C63FB03B165;
+			remoteInfo = HushsignalActivity;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		F83CB27923BDA44FBA219361 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				D124A7756E06FA2A84EA19C8 /* HushsignalActivity.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		026326D44A702C0492C5F88F /* Sound.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sound.swift; sourceTree = "<group>"; };
+		0C22D0541E24B2BB8515662F /* Playout.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = Playout.c; sourceTree = "<group>"; };
+		0CFC8F4316A4870F2443F9B8 /* HushsignalTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HushsignalTests.swift; sourceTree = "<group>"; };
+		10DDB4DB0BD08CCE3D74D9DF /* ListeningFlow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListeningFlow.swift; sourceTree = "<group>"; };
+		171DE48C8369834989987D57 /* Views.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views.swift; sourceTree = "<group>"; };
+		2026D44B4A4527E9852E501A /* Feed.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Feed.swift; sourceTree = "<group>"; };
+		23D9AEFC06B11C0C519232CC /* HushsignalActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HushsignalActivity.swift; sourceTree = "<group>"; };
+		2A1FBB178D5E03CF1C1E5F4C /* MonitoringTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonitoringTests.swift; sourceTree = "<group>"; };
+		2C1BC584D8E05125E5E49459 /* Fragment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Fragment.swift; sourceTree = "<group>"; };
+		2CB712755BC40F3F91A5851B /* LiveZoom.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveZoom.swift; sourceTree = "<group>"; };
+		335A63C82091432EA0DBF4A2 /* HushsignalUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = HushsignalUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		36139B809DA1395192FEE28B /* ListeningTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListeningTests.swift; sourceTree = "<group>"; };
+		45AD1E15D484F3C3ECFD8AB5 /* HushsignalActivity.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = HushsignalActivity.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		5362E6B9E044B508C0E69DEE /* Shutter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shutter.swift; sourceTree = "<group>"; };
+		5D888F12905F3A8245C319F6 /* Monitoring.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Monitoring.swift; sourceTree = "<group>"; };
+		5FA07B2C66E3ACD3DF48344B /* HushsignalTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = HushsignalTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		6D18B0616BB8039660DBA821 /* Frigate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Frigate.swift; sourceTree = "<group>"; };
+		76F09A30E2298371774EEF86 /* OfflineDemo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfflineDemo.swift; sourceTree = "<group>"; };
+		828008A3A404E6C4AE8196DB /* harbor-picture.mp4 */ = {isa = PBXFileReference; path = "harbor-picture.mp4"; sourceTree = "<group>"; };
+		83841463600BE38E0CD4EE4E /* harbor.mp4 */ = {isa = PBXFileReference; path = harbor.mp4; sourceTree = "<group>"; };
+		89E317F0638174FA9C623842 /* cove-picture.mp4 */ = {isa = PBXFileReference; path = "cove-picture.mp4"; sourceTree = "<group>"; };
+		8E200B96A48275FA6BA7B5F8 /* Picture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Picture.swift; sourceTree = "<group>"; };
+		9613E2688D0F5340A25DC0B1 /* Flow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Flow.swift; sourceTree = "<group>"; };
+		983164F0FFED02708640CC1E /* HushsignalApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HushsignalApp.swift; sourceTree = "<group>"; };
+		A5A0D1C0EA15D205E87F22D3 /* Playout.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Playout.h; sourceTree = "<group>"; };
+		A98A1FB9E990D9A3E19259BC /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		B887473EF570D93DCAE1E944 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		B91AB002AE098952B5190E28 /* SnapshotTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnapshotTests.swift; sourceTree = "<group>"; };
+		BC90BD91BA91F1AA0718CAF9 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		C1BD299FDAEFE849C53B77B3 /* Hushsignal.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Hushsignal.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C5EDF1A06DFB64E4393805BF /* harbor-sound.m4a */ = {isa = PBXFileReference; path = "harbor-sound.m4a"; sourceTree = "<group>"; };
+		C75C4A26CBE7CC60F2A52A93 /* ListeningSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListeningSession.swift; sourceTree = "<group>"; };
+		CD60484C4E2BB53E8E50029D /* ListeningCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListeningCard.swift; sourceTree = "<group>"; };
+		DB1A02E6EF7559C0C5638B57 /* Replay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Replay.swift; sourceTree = "<group>"; };
+		DBB240EA72F7B7CD2FD01359 /* cove.mp4 */ = {isa = PBXFileReference; path = cove.mp4; sourceTree = "<group>"; };
+		E71979BCE497976A7C3A7A4E /* Snapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Snapshot.swift; sourceTree = "<group>"; };
+		EF956860DD175B7735BFEA81 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F6CF998E34CB1F4FB68CC828 /* cove-sound.m4a */ = {isa = PBXFileReference; path = "cove-sound.m4a"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0C6D9D1D8CF866A4A7945D72 /* ListeningWidget */ = {
+			isa = PBXGroup;
+			children = (
+				23D9AEFC06B11C0C519232CC /* HushsignalActivity.swift */,
+				A98A1FB9E990D9A3E19259BC /* Info.plist */,
+			);
+			path = ListeningWidget;
+			sourceTree = "<group>";
+		};
+		16DA06FB8E672BFFBF237D02 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				9613E2688D0F5340A25DC0B1 /* Flow.swift */,
+				10DDB4DB0BD08CCE3D74D9DF /* ListeningFlow.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		2FB8421A031D192175625369 /* Demo */ = {
+			isa = PBXGroup;
+			children = (
+				89E317F0638174FA9C623842 /* cove-picture.mp4 */,
+				F6CF998E34CB1F4FB68CC828 /* cove-sound.m4a */,
+				DBB240EA72F7B7CD2FD01359 /* cove.mp4 */,
+				828008A3A404E6C4AE8196DB /* harbor-picture.mp4 */,
+				C5EDF1A06DFB64E4393805BF /* harbor-sound.m4a */,
+				83841463600BE38E0CD4EE4E /* harbor.mp4 */,
+			);
+			path = Demo;
+			sourceTree = "<group>";
+		};
+		7A5874E562BCDABABB35B9F7 /* Hushsignal */ = {
+			isa = PBXGroup;
+			children = (
+				EF956860DD175B7735BFEA81 /* Assets.xcassets */,
+				2026D44B4A4527E9852E501A /* Feed.swift */,
+				2C1BC584D8E05125E5E49459 /* Fragment.swift */,
+				6D18B0616BB8039660DBA821 /* Frigate.swift */,
+				983164F0FFED02708640CC1E /* HushsignalApp.swift */,
+				BC90BD91BA91F1AA0718CAF9 /* Info.plist */,
+				C75C4A26CBE7CC60F2A52A93 /* ListeningSession.swift */,
+				2CB712755BC40F3F91A5851B /* LiveZoom.swift */,
+				5D888F12905F3A8245C319F6 /* Monitoring.swift */,
+				76F09A30E2298371774EEF86 /* OfflineDemo.swift */,
+				8E200B96A48275FA6BA7B5F8 /* Picture.swift */,
+				0C22D0541E24B2BB8515662F /* Playout.c */,
+				A5A0D1C0EA15D205E87F22D3 /* Playout.h */,
+				B887473EF570D93DCAE1E944 /* PrivacyInfo.xcprivacy */,
+				DB1A02E6EF7559C0C5638B57 /* Replay.swift */,
+				5362E6B9E044B508C0E69DEE /* Shutter.swift */,
+				E71979BCE497976A7C3A7A4E /* Snapshot.swift */,
+				026326D44A702C0492C5F88F /* Sound.swift */,
+				171DE48C8369834989987D57 /* Views.swift */,
+				2FB8421A031D192175625369 /* Demo */,
+			);
+			path = Hushsignal;
+			sourceTree = "<group>";
+		};
+		88A8E05A2A071171242F4E7A = {
+			isa = PBXGroup;
+			children = (
+				7A5874E562BCDABABB35B9F7 /* Hushsignal */,
+				0C6D9D1D8CF866A4A7945D72 /* ListeningWidget */,
+				F81AF79457E106E7A6ED363A /* Shared */,
+				FCFE4E414D9C6054C4F051B2 /* Tests */,
+				16DA06FB8E672BFFBF237D02 /* UITests */,
+				F3FC42F1C880AA95B75B31AF /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F3FC42F1C880AA95B75B31AF /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C1BD299FDAEFE849C53B77B3 /* Hushsignal.app */,
+				45AD1E15D484F3C3ECFD8AB5 /* HushsignalActivity.appex */,
+				5FA07B2C66E3ACD3DF48344B /* HushsignalTests.xctest */,
+				335A63C82091432EA0DBF4A2 /* HushsignalUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F81AF79457E106E7A6ED363A /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				CD60484C4E2BB53E8E50029D /* ListeningCard.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		FCFE4E414D9C6054C4F051B2 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				0CFC8F4316A4870F2443F9B8 /* HushsignalTests.swift */,
+				36139B809DA1395192FEE28B /* ListeningTests.swift */,
+				2A1FBB178D5E03CF1C1E5F4C /* MonitoringTests.swift */,
+				B91AB002AE098952B5190E28 /* SnapshotTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1F04421CA7539C5C5DC2A9BC /* HushsignalTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7708289517C641EAEE007475 /* Build configuration list for PBXNativeTarget "HushsignalTests" */;
+			buildPhases = (
+				5F4886BAA20C425A2D74CA17 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				531C74431EF3CE0E04F51A04 /* PBXTargetDependency */,
+			);
+			name = HushsignalTests;
+			packageProductDependencies = (
+			);
+			productName = HushsignalTests;
+			productReference = 5FA07B2C66E3ACD3DF48344B /* HushsignalTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		34D60D6E992139798B0E8079 /* Hushsignal */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C4759363EDB946E333300C13 /* Build configuration list for PBXNativeTarget "Hushsignal" */;
+			buildPhases = (
+				0E17A5D9592D4742D00F956D /* Sources */,
+				54398BACC4AAAA251F9C6400 /* Resources */,
+				F83CB27923BDA44FBA219361 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8FFC2BE0DAFA4EC25F5E8FE1 /* PBXTargetDependency */,
+			);
+			name = Hushsignal;
+			packageProductDependencies = (
+			);
+			productName = Hushsignal;
+			productReference = C1BD299FDAEFE849C53B77B3 /* Hushsignal.app */;
+			productType = "com.apple.product-type.application";
+		};
+		606F720500143C63FB03B165 /* HushsignalActivity */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0F888B3B1EB3E8FD68F3020C /* Build configuration list for PBXNativeTarget "HushsignalActivity" */;
+			buildPhases = (
+				608EB875B6FC82B7A871FDD0 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HushsignalActivity;
+			packageProductDependencies = (
+			);
+			productName = HushsignalActivity;
+			productReference = 45AD1E15D484F3C3ECFD8AB5 /* HushsignalActivity.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		FF35C1F18ADA4D1BC061B159 /* HushsignalUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E8790A1EFB95ABD1DC743717 /* Build configuration list for PBXNativeTarget "HushsignalUITests" */;
+			buildPhases = (
+				94F474409812367E91EEB649 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DAB22D1E3D3B658E665B5FA4 /* PBXTargetDependency */,
+			);
+			name = HushsignalUITests;
+			packageProductDependencies = (
+			);
+			productName = HushsignalUITests;
+			productReference = 335A63C82091432EA0DBF4A2 /* HushsignalUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0CE3A2F4B1F59C806B6F4147 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					1F04421CA7539C5C5DC2A9BC = {
+						ProvisioningStyle = Automatic;
+					};
+					34D60D6E992139798B0E8079 = {
+						ProvisioningStyle = Automatic;
+					};
+					606F720500143C63FB03B165 = {
+						ProvisioningStyle = Automatic;
+					};
+					FF35C1F18ADA4D1BC061B159 = {
+						ProvisioningStyle = Automatic;
+						TestTargetID = 34D60D6E992139798B0E8079;
+					};
+				};
+			};
+			buildConfigurationList = F93C110E9983EAA04B842D67 /* Build configuration list for PBXProject "Hushsignal" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 88A8E05A2A071171242F4E7A;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F3FC42F1C880AA95B75B31AF /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				34D60D6E992139798B0E8079 /* Hushsignal */,
+				606F720500143C63FB03B165 /* HushsignalActivity */,
+				1F04421CA7539C5C5DC2A9BC /* HushsignalTests */,
+				FF35C1F18ADA4D1BC061B159 /* HushsignalUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		54398BACC4AAAA251F9C6400 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DA2BF59D592883DE951C1141 /* Assets.xcassets in Resources */,
+				C4DAEEDF0BBD1C28F79B46C0 /* PrivacyInfo.xcprivacy in Resources */,
+				DB8E9D11936FD64E6A6938D9 /* cove-picture.mp4 in Resources */,
+				1CBDD00C24705A24739961A8 /* cove-sound.m4a in Resources */,
+				CAC7E2E506A91FDB8C1CFBD4 /* cove.mp4 in Resources */,
+				38C1F8CC348D64426DEA44CB /* harbor-picture.mp4 in Resources */,
+				0617E2C80CEF3B4D8D4C9D2B /* harbor-sound.m4a in Resources */,
+				AF92FA5A09F1C2B4C6C25D9F /* harbor.mp4 in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0E17A5D9592D4742D00F956D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				98FB834160CAB75E3C6EE609 /* Feed.swift in Sources */,
+				0A756C1D336EACA26AF650E3 /* Fragment.swift in Sources */,
+				3C0D005984B90549C7D4B43E /* Frigate.swift in Sources */,
+				4741AADBE4A5E716B331B08C /* HushsignalApp.swift in Sources */,
+				7AC9B6F6D1E165B7067ADC5A /* ListeningCard.swift in Sources */,
+				99CBE73E15DD294A9AF16AC9 /* ListeningSession.swift in Sources */,
+				1A4EDD8131EDF8CC68598E3E /* LiveZoom.swift in Sources */,
+				0C28920D237039EBBA85284A /* Monitoring.swift in Sources */,
+				CC4A8E04F94754EEB8066213 /* OfflineDemo.swift in Sources */,
+				77C11F393D5D3EBB2370F359 /* Picture.swift in Sources */,
+				F031358BD70DE292EC02B769 /* Playout.c in Sources */,
+				EF1C1D8DE5B012C8478FF35F /* Replay.swift in Sources */,
+				E2DC01EDF3C554273AF2D0CD /* Shutter.swift in Sources */,
+				C8178D74DEFA5BBA44A3C343 /* Snapshot.swift in Sources */,
+				9F8926834FEB64C79A801172 /* Sound.swift in Sources */,
+				8274731D0E61483C1C97FD15 /* Views.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5F4886BAA20C425A2D74CA17 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D9E29EA7949AEA89D8582201 /* HushsignalTests.swift in Sources */,
+				47D171920A919A52F03542D6 /* ListeningTests.swift in Sources */,
+				714B99A6BDF2725FCE3764E1 /* MonitoringTests.swift in Sources */,
+				75D2578D68F65969B2B2E52E /* SnapshotTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		608EB875B6FC82B7A871FDD0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1C430C477912ECA75E52E898 /* HushsignalActivity.swift in Sources */,
+				459DA7F61AE28FD65D5F2343 /* ListeningCard.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		94F474409812367E91EEB649 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E9643748943840CACABEF31D /* Flow.swift in Sources */,
+				6B45F30F7F7464F1EF416834 /* ListeningFlow.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		531C74431EF3CE0E04F51A04 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 34D60D6E992139798B0E8079 /* Hushsignal */;
+			targetProxy = 4DDEF3008839A4E281B90969 /* PBXContainerItemProxy */;
+		};
+		8FFC2BE0DAFA4EC25F5E8FE1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 606F720500143C63FB03B165 /* HushsignalActivity */;
+			targetProxy = F2A9030B4150A54CB8E1C166 /* PBXContainerItemProxy */;
+		};
+		DAB22D1E3D3B658E665B5FA4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 34D60D6E992139798B0E8079 /* Hushsignal */;
+			targetProxy = E853925F4DC16D9D8419FB41 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		075751781DB21A0C15105D8C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Hushsignal/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.corylogan.hushsignal;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_OBJC_BRIDGING_HEADER = Hushsignal/Playout.h;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		09354A2642E15C221A1F52F8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				INFOPLIST_FILE = ListeningWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.corylogan.hushsignal.activity;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) LISTENING_WIDGET";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		25CB034D4FAF7DA9B9852CA0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 19;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.4;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		512BFEBE928219FE96C0A53E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.corylogan.hushsignal.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Hushsignal.app/Hushsignal";
+			};
+			name = Debug;
+		};
+		56D284EA3DBAAAC47DBA6F05 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 19;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.4;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6A42112374E1E7659C0FF511 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Hushsignal/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.corylogan.hushsignal;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_OBJC_BRIDGING_HEADER = Hushsignal/Playout.h;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BBD8D85824F902794E29FB18 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.corylogan.hushsignal.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Hushsignal.app/Hushsignal";
+			};
+			name = Release;
+		};
+		CF4CC4AD4B3A0030F8446685 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.corylogan.hushsignal.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Hushsignal;
+			};
+			name = Debug;
+		};
+		E6380B4D4C57D7A36899ECDA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.corylogan.hushsignal.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Hushsignal;
+			};
+			name = Release;
+		};
+		FF5DB71FFAF0D42EBB50B082 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				INFOPLIST_FILE = ListeningWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.corylogan.hushsignal.activity;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) LISTENING_WIDGET";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0F888B3B1EB3E8FD68F3020C /* Build configuration list for PBXNativeTarget "HushsignalActivity" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FF5DB71FFAF0D42EBB50B082 /* Debug */,
+				09354A2642E15C221A1F52F8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7708289517C641EAEE007475 /* Build configuration list for PBXNativeTarget "HushsignalTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				512BFEBE928219FE96C0A53E /* Debug */,
+				BBD8D85824F902794E29FB18 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C4759363EDB946E333300C13 /* Build configuration list for PBXNativeTarget "Hushsignal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6A42112374E1E7659C0FF511 /* Debug */,
+				075751781DB21A0C15105D8C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E8790A1EFB95ABD1DC743717 /* Build configuration list for PBXNativeTarget "HushsignalUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CF4CC4AD4B3A0030F8446685 /* Debug */,
+				E6380B4D4C57D7A36899ECDA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F93C110E9983EAA04B842D67 /* Build configuration list for PBXProject "Hushsignal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				56D284EA3DBAAAC47DBA6F05 /* Debug */,
+				25CB034D4FAF7DA9B9852CA0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0CE3A2F4B1F59C806B6F4147 /* Project object */;
+}
