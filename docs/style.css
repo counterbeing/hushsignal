@@ -21,6 +21,15 @@ h1{font-size:clamp(3.3rem,6.25vw,5.3rem);line-height:1.02}
 h2{font-size:clamp(2.3rem,3.8vw,3.1rem);line-height:1.06}
 p{line-height:1.54;color:var(--muted);text-wrap:pretty}
 .lead{font-size:clamp(1.12rem,1.53vw,1.28rem);margin-top:1.35rem;max-width:43ch;letter-spacing:-.015em}
+.get-app{flex-wrap:wrap;gap:.4rem 1.25rem;margin-top:1.55rem}
+.get-app a{justify-content:center;text-align:center;font-weight:600}
+.get-app .download{background:var(--green);color:var(--paper);min-height:3.1rem;padding:.7rem 1.25rem;border-radius:.9rem;font-size:1rem;text-decoration:none}
+.get-app .download:hover{background:var(--ink)}
+.get-app .download:focus-visible{border-radius:.9rem}
+@media(max-width:510px),(min-width:881px) and (max-width:990px){
+ .get-app{flex-direction:column;align-items:stretch;gap:.15rem;margin-top:1.25rem}
+ .get-app+.benefit{margin-top:.6rem}
+}
 .benefit{display:flex;gap:.72rem;align-items:flex-start;max-width:30rem;margin-top:1.35rem;padding-top:1.25rem;border-top:1px solid var(--line);font-size:.99rem}
 .benefit p{color:var(--ink)}
 .benefit a{white-space:nowrap}
