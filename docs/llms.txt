@@ -1,0 +1,20 @@
+# Hushsignal
+
+> Hushsignal is an independent, paid iPhone and iPad app for watching and listening to cameras on your own Frigate server. Frigate handles recording and retention. Hushsignal connects directly without a Hushsignal account or cloud relay.
+
+Sign in to Frigate over HTTPS with its built-in password login. Hushsignal uses Frigate’s go2rtc streams. H.264 video with AAC audio is a good starting point.
+
+Listen to multiple rooms with the screen locked, watch live video in Picture in Picture, replay retained recordings and save snapshots to Photos. Playback can stop and cannot replace direct supervision.
+
+## Using Hushsignal
+
+- [Product overview](https://hushsignal.corylogan.com/)
+- [Getting started with Frigate at home](https://hushsignal.corylogan.com/frigate-guide/)
+- [Connection requirements and support](https://hushsignal.corylogan.com/support/)
+- [Privacy policy](https://hushsignal.corylogan.com/privacy/)
+- [App Store listing](https://apps.apple.com/us/app/hushsignal/id6846290384)
+
+## Optional
+
+- [Official Frigate quick start](https://docs.frigate.video/guides/getting_started/)
+- [Official Frigate hardware guide](https://docs.frigate.video/frigate/hardware/)

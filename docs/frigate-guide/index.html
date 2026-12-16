@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f6f5eb">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="description" content="Considering a self-hosted baby monitor? Learn which camera and computer to use, how much storage you might need and how to test Frigate audio on iPhone or iPad.">
+  <title>A self-hosted baby monitor with Frigate · Hushsignal</title>
+  <link rel="icon" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="describedby" href="/llms.txt" type="text/plain">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap">
+  <a class="brand" href="../" aria-label="Hushsignal home"><img src="../icon.png" width="40" height="40" alt="">Hushsignal</a>
+  <nav aria-label="Site"><a href="../privacy/">Privacy</a><a href="../support/">Support</a></nav>
+</header>
+<main id="main" class="article">
+  <h1>Using Frigate as a baby monitor</h1>
+  <p class="lead">Start with one camera, a computer you can leave on and a reliable home network. If you want to look back at last night, you’ll also need room on a drive for recordings.</p>
+
+  <ol class="setup-flow" aria-label="How the picture and sound reach your phone">
+    <li>
+      <svg viewBox="0 0 80 64" aria-hidden="true">
+        <rect x="21" y="4" width="38" height="40" rx="15" fill="var(--paper)"/>
+        <circle cx="40" cy="23" r="10" fill="var(--sea)"/><circle cx="40" cy="23" r="4"/>
+        <path d="M35 44v8l-11 4q-3 3 0 4h32q3-1 0-4l-11-4v-8M40 38h.1"/>
+      </svg>
+      Camera
+    </li>
+    <li>
+      <svg viewBox="0 0 80 64" aria-hidden="true">
+        <path d="M7 33 18 15q2-3 7-3h30q5 0 7 3l11 18" fill="var(--sea)"/>
+        <rect x="6" y="30" width="68" height="23" rx="6" fill="var(--paper)"/>
+        <path d="M16 42h10m6 0h10m-26 11v3m48-3v3"/><circle cx="62" cy="42" r="3" fill="var(--sea)"/>
+      </svg>
+      Frigate
+    </li>
+    <li>
+      <svg viewBox="0 0 80 64" aria-hidden="true">
+        <rect x="22" y="2" width="36" height="60" rx="8" fill="var(--paper)"/>
+        <path d="M36 8h8m-10 48h12"/><rect x="27" y="20" width="26" height="23" rx="6" fill="var(--sea)"/>
+        <path d="M31 32q4-8 9 0t9 0"/>
+      </svg>
+      Hushsignal
+    </li>
+  </ol>
+
+  <p><a href="https://frigate.video/">Frigate</a> is free, open-source software that turns that computer into your camera server. You choose where the video lives and how long to keep it. You’re also the person who keeps the computer running, installs updates and fixes the Wi-Fi when it drops.</p>
+  <p>Check the picture, sound and recordings in Frigate’s web interface before buying an app. <a href="../">Hushsignal</a> is an independent iPhone and iPad app you can buy once to keep listening with the screen locked.</p>
+
+  <h2>What to check before you buy</h2>
+  <p><strong>A camera with a microphone.</strong> Check the specs for RTSP, a way for the camera to send picture and sound over your home network. A camera that works only through its maker’s cloud app won’t be enough. H.264 video and AAC audio are a good starting point. Check that the microphone works on the local stream, even in night mode.</p>
+  <p><strong>An always-on computer.</strong> A spare PC or a small Intel mini PC with integrated graphics can run Frigate. Set it to stay awake and restart after a power outage. More cameras, higher resolutions and object detection add work. Check <a href="https://docs.frigate.video/frigate/hardware/">Frigate’s hardware guide</a> before choosing a machine.</p>
+  <p><strong>A reliable connection.</strong> Wire the computer to your router if you can. If the camera uses Wi-Fi, test it in the room with the door closed. Keep the camera and all cords <a href="https://www.cpsc.gov/Recalls/2011/two-strangulation-deaths-prompt-summer-infant-to-recall-video-baby-monitors-with-cords">at least three feet from the crib</a> and out of reach.</p>
+
+  <h2 id="storage">How much storage?</h2>
+  <p>Live viewing works without saving footage. For replay, use free space on the computer’s drive or add a dedicated recording drive. Look up the recording stream’s bitrate, the amount of data it sends each second.</p>
+  <table class="storage">
+    <caption>Approximate space for continuous recording at an average of 2 megabits per second per camera</caption>
+    <thead><tr><th scope="col">Cameras</th><th scope="col">One day</th><th scope="col">One week</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">1</th><td>22 GB</td><td>151 GB</td></tr>
+      <tr><th scope="row">2</th><td>43 GB</td><td>302 GB</td></tr>
+    </tbody>
+  </table>
+  <p>Double the bitrate and you’ll roughly double the space. Leave extra room for the system and changes in bitrate. Check actual usage after a full day. Keeping only motion clips saves space, but you may miss a quiet moment you wanted to replay.</p>
+
+  <h2 id="setup">Get one room working first</h2>
+  <p><strong>1. Install Frigate.</strong> Start with a computer running Linux. The <a href="https://docs.frigate.video/guides/getting_started/">official Frigate quick start</a> walks you through installing Docker Engine and Frigate. Docker Compose starts Frigate and tells it where to keep its settings and recordings. Point the media folder at the drive you chose. Open Frigate from your home network and set a strong admin password.</p>
+  <p><strong>2. Check live sound.</strong> Add your camera to Frigate. Its built-in streaming service, <strong>go2rtc</strong>, can share the camera’s stream with live viewers. Give the stream the same name as the camera in Frigate, or <a href="https://docs.frigate.video/configuration/live/">map it in Live View</a>. Open the feed in Frigate, unmute it and listen for a familiar sound.</p>
+  <p><strong>3. Decide what to keep.</strong> For overnight replay, enable recording, assign the camera input the record role and set <a href="https://docs.frigate.video/configuration/record/">continuous retention</a> to the number of days you want. Play back a minute you just recorded. If live sound works but replay is silent, check that the recording stream has audio and the <a href="https://docs.frigate.video/configuration/ffmpeg_presets/">recording preset</a> keeps it.</p>
+
+  <h2 id="listening">Listen from your phone</h2>
+  <p>Open Hushsignal on your home Wi-Fi. Enter your Frigate server’s HTTPS address and sign in with a <a href="https://docs.frigate.video/configuration/authentication/">read-only Frigate account</a> using its built-in password login. Use a certificate your device trusts for replay. Hushsignal finds the cameras on that server. You don’t need to enter camera URLs or create a Hushsignal account.</p>
+  <p>The app connects directly, without a Hushsignal cloud relay. Keep the cameras, go2rtc and Frigate private. You don’t need to open ports on your router to use them at home. Away from home, you’ll need a secure way back to your network, such as a VPN.</p>
+  <p>Tap the headphones icon on the camera, lock your phone and have someone speak near the camera. Check that you can hear them where you’ll actually be listening. Try it again after a call or disconnecting your earbuds.</p>
+  <aside><strong>Keep a backup handy.</strong> Power, Wi-Fi and phone interruptions can stop audio. Use a dependable backup such as a separate baby monitor. Hushsignal can’t replace direct supervision.</aside>
+  <nav class="guide-resources" aria-label="Next steps"><a href="https://apps.apple.com/us/app/hushsignal/id6846290384">Hushsignal on the App Store</a><a href="../support/">Help with setup and sound</a></nav>
+</main>
+<footer class="wrap">
+  <small>Independent Frigate companion</small>
+  <nav aria-label="More information"><a href="../privacy/">Privacy</a><a href="../support/">Support</a><a href="/llms.txt" type="text/plain">llms.txt</a></nav>
+</footer>
+</body>
+</html>
